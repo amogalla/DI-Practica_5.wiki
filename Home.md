@@ -1,1 +1,1 @@
-Welcome to the DI-Practica_5 wiki!
+En esta wiki podrás acceder a toda la documentación necesaria para utilizar la aplicación DI-Practica5
